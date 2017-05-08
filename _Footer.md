@@ -1,0 +1,1 @@
+# Congrutations! You readed empty wiki!
